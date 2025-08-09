@@ -1,0 +1,228 @@
+.frutas {
+  position: absolute;
+  display: none;
+}
+
+/* Configuração padrão das frutas */
+.bnn-1x1 {
+  width: 12%;
+  top: 12%;
+  right: 4%;
+  transform: rotate(110deg) scaleY(-1);
+  filter: blur(0.5px);
+  position: absolute;
+}
+.bnn-1x2 {
+  width: 17%;
+  top: 32%;
+  left: 23%;
+  filter: blur(1px);
+  position: absolute;
+}
+.bnn-1x3 {
+  width: 11%;
+  top: 90%;
+  right: 28%;
+  z-index: 1;
+  transform: rotate(-85deg) scaleX(1);
+  position: absolute;
+}
+.bnn-2x1 {
+  width: 22%;
+  top: 94%;
+  right: -10%;
+  z-index: 1;
+  transform: rotate(-85deg) scaleY(-1) scaleX(-1);
+  filter: blur(2px);
+  position: absolute;
+}
+.bnn-2x2 {
+  width: 12%;
+  top: 155%;
+  left: 40%;
+  z-index: 1;
+  transform: rotate(-85deg);
+  position: absolute;
+}
+.bnn-2x3 {
+  width: 22%;
+  top: 175%;
+  left: -6%;
+  z-index: 1;
+  transform: rotate(-10deg) scaleX(-1);
+  filter: blur(3px);
+  position: absolute;
+}
+.bnn-3x1 {
+  width: 9%;
+  top: 265%;
+  left: 2%;
+  z-index: 1;
+  transform: rotate(90deg) scaleX(-1);
+  filter: blur(2px);
+  position: absolute;
+}
+.bnn-3x2 {
+  width: 12%;
+  top: 235%;
+  right: -2%;
+  z-index: 1;
+  transform: rotate(170deg) scaleY(-1);
+  filter: blur(1px);
+  position: absolute;
+}
+.bnn-4x1 {
+  width: 16%;
+  top: 295%;
+  right: -4%;
+  z-index: 1;
+  transform: rotate(0deg) scaleX(-1);
+  filter: blur(2px);
+  position: absolute;
+}
+.bnn-4x2 {
+  width: 5%;
+  top: 356%;
+  left: 43%;
+  z-index: 1;
+  transform: rotate(-15deg) scaleX(-1);
+  filter: blur(1px);
+  position: absolute;
+}
+.bnn-4x3 {
+  width: 10%;
+  top: 368%;
+  left: -2%;
+  z-index: -1;
+  transform: rotate(95deg) scaleX(-1);
+  position: absolute;
+}
+.morango {
+  display: none;
+}
+
+/* Responsividade: telas até 900px */
+@media (max-width: 900px) {
+  .bnn-1x1,
+  .bnn-1x2,
+  .bnn-1x3,
+  .bnn-2x1,
+  .bnn-2x2,
+  .bnn-2x3,
+  .bnn-3x1,
+  .bnn-3x2,
+  .bnn-4x1,
+  .bnn-4x2,
+  .bnn-4x3 {
+    width: 18%;
+    filter: blur(1.5px);
+  }
+  .bnn-1x1 {
+    top: 10%;
+    right: 2%;
+  }
+  .bnn-1x2 {
+    top: 28%;
+    left: 10%;
+  }
+  .bnn-1x3 {
+    top: 80%;
+    right: 18%;
+  }
+  .bnn-2x1 {
+    top: 85%;
+    right: -8%;
+  }
+  .bnn-2x2 {
+    top: 120%;
+    left: 30%;
+  }
+  .bnn-2x3 {
+    top: 140%;
+    left: -4%;
+  }
+  .bnn-3x1 {
+    top: 200%;
+    left: 1%;
+  }
+  .bnn-3x2 {
+    top: 180%;
+    right: -1%;
+  }
+  .bnn-4x1 {
+    top: 220%;
+    right: -2%;
+  }
+  .bnn-4x2 {
+    top: 260%;
+    left: 30%;
+  }
+  .bnn-4x3 {
+    top: 270%;
+    left: -1%;
+  }
+}
+
+/* Responsividade: telas até 600px */
+@media (max-width: 600px) {
+  .bnn-1x1,
+  .bnn-1x2,
+  .bnn-1x3,
+  .bnn-2x1,
+  .bnn-2x2,
+  .bnn-2x3,
+  .bnn-3x1,
+  .bnn-3x2,
+  .bnn-4x1,
+  .bnn-4x2,
+  .bnn-4x3 {
+    width: 28vw;
+    min-width: 60px;
+    max-width: 100px;
+    filter: blur(2px);
+  }
+  .bnn-1x1 {
+    top: 8%;
+    right: 1%;
+  }
+  .bnn-1x2 {
+    top: 18%;
+    left: 5%;
+  }
+  .bnn-1x3 {
+    top: 60%;
+    right: 10%;
+  }
+  .bnn-2x1 {
+    top: 65%;
+    right: -5%;
+  }
+  .bnn-2x2 {
+    top: 90%;
+    left: 10%;
+  }
+  .bnn-2x3 {
+    top: 110%;
+    left: -2%;
+  }
+  .bnn-3x1 {
+    top: 140%;
+    left: 0;
+  }
+  .bnn-3x2 {
+    top: 120%;
+    right: 0;
+  }
+  .bnn-4x1 {
+    top: 150%;
+    right: 0;
+  }
+  .bnn-4x2 {
+    top: 170%;
+    left: 10%;
+  }
+  .bnn-4x3 {
+    top: 180%;
+    left: 0;
+  }
+}
