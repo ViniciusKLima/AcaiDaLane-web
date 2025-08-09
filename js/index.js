@@ -59,7 +59,7 @@ document.addEventListener("DOMContentLoaded", function () {
     for (let i = 1; i <= qtd; i++) {
       const img = document.createElement("img");
       img.src = "img/fruta-acai.png";
-      img.className = `frutas acai acai${linha}x${i}`;
+      img.className = `frutas acai acai-${linha}x${i}`;
       container.appendChild(img);
     }
   });
@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", function () {
     for (let i = 1; i <= qtd; i++) {
       const img = document.createElement("img");
       img.src = "img/morango.png";
-      img.className = `frutas morango morango${linha}x${i}`;
+      img.className = `frutas morango morango-${linha}x${i}`;
       container.appendChild(img);
     }
   });

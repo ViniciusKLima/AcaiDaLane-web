@@ -1,6 +1,5 @@
 .frutas {
   position: absolute;
-  display: none;
 }
 
 /* Configuração padrão das frutas */
@@ -31,14 +30,14 @@
   width: 22%;
   top: 94%;
   right: -10%;
-  z-index: 1;
+  z-index: 2;
   transform: rotate(-85deg) scaleY(-1) scaleX(-1);
   filter: blur(2px);
   position: absolute;
 }
 .bnn-2x2 {
   width: 12%;
-  top: 155%;
+  top: 145%;
   left: 40%;
   z-index: 1;
   transform: rotate(-85deg);
@@ -46,9 +45,9 @@
 }
 .bnn-2x3 {
   width: 22%;
-  top: 175%;
+  top: 170%;
   left: -6%;
-  z-index: 1;
+  z-index: 2;
   transform: rotate(-10deg) scaleX(-1);
   filter: blur(3px);
   position: absolute;
@@ -57,7 +56,7 @@
   width: 9%;
   top: 265%;
   left: 2%;
-  z-index: 1;
+  z-index: 2;
   transform: rotate(90deg) scaleX(-1);
   filter: blur(2px);
   position: absolute;
@@ -97,7 +96,198 @@
   transform: rotate(95deg) scaleX(-1);
   position: absolute;
 }
-.morango {
+
+/* Frutas Açaí */
+.acai-1x1 {
+  width: 6%;
+  top: 18%;
+  left: 1%;
+  transform: rotate(-110deg) scaleY(-1);
+  filter: blur(0.5px);
+  position: absolute;
+}
+
+.acai-1x2 {
+  width: 3%;
+  top: 16%;
+  right: 40%;
+  transform: rotate(-170deg) scaleY(-1);
+  filter: blur(1px);
+  position: absolute;
+}
+
+.acai-1x3 {
+  width: 5%;
+  bottom: 10%;
+  left: 40%;
+  transform: rotate(-140deg) scaleY(-1);
+  filter: blur(1.5px);
+  position: absolute;
+  z-index: 5;
+}
+
+.acai-2x1 {
+  width: 10%;
+  top: 120%;
+  left: -3%;
+  transform: rotate(-110deg) scaleY(-1);
+  filter: blur(1px);
+  position: absolute;
+  z-index: 50;
+}
+
+.acai-2x2 {
+  width: 8%;
+  top: 170%;
+  right: 10%;
+  transform: rotate(-170deg) scaleY(-1);
+  filter: blur(1px);
+  position: absolute;
+  z-index: 50;
+}
+
+.acai-3x1 {
+  width: 9%;
+  top: 214%;
+  left: 3%;
+  transform: rotate(-110deg) scaleY(-1);
+  filter: blur(1px);
+  position: absolute;
+  z-index: 50;
+}
+.acai-3x2 {
+  width: 9%;
+  top: 214%;
+  right: -3%;
+  transform: rotate(-190deg) scaleY(-1);
+  filter: blur(2px);
+  position: absolute;
+  z-index: 50;
+}
+
+.acai-3x3 {
+  width: 10%;
+  top: 285%;
+  right: 10%;
+  transform: rotate(100deg) scaleY(-1);
+  filter: blur(1px);
+  position: absolute;
+  z-index: 50;
+}
+.acai-4x1 {
+  width: 10%;
+  top: 295%;
+  left: -6%;
+  transform: rotate(-100deg) scaleY(-1);
+  filter: blur(1px);
+  position: absolute;
+  z-index: 50;
+}
+.acai-4x2 {
+  width: 7%;
+  top: 310%;
+  left: 35%;
+  transform: rotate(-190deg) scaleY(-1);
+  filter: blur(1px);
+  position: absolute;
+  z-index: -10;
+}
+
+.acai-4x3 {
+  width: 8%;
+  top: 360%;
+  right: 23%;
+  transform: rotate(-190deg) scaleY(-1);
+  filter: blur(1px);
+  position: absolute;
+  z-index: -10;
+}
+
+/* Frutas Morango */
+.morango-1x1 {
+  width: 9%;
+  top: 1%;
+  left: 45%;
+  transform: rotate(-50deg) scaleY(1);
+  filter: blur(0.7px);
+  position: absolute;
+  z-index: -10;
+}
+.morango-1x2 {
+  width: 6%;
+  top: 40%;
+  left: 10%;
+  transform: rotate(0deg) scaleY(1);
+  filter: blur(0.7px);
+  position: absolute;
+  z-index: -10;
+}
+.morango-1x3 {
+  width: 5%;
+  top: 100%;
+  right: 8%;
+  transform: rotate(60deg) scaleY(1);
+  filter: blur(0px);
+  position: absolute;
+  z-index: 1;
+}
+.morango-2x1 {
+  width: 7%;
+  top: 148%;
+  right: 25%;
+  transform: rotate(0deg) scaleY(1);
+  filter: blur(0px);
+  position: absolute;
+  z-index: 1;
+}
+.morango-2x2 {
+  width: 10%;
+  top: 168%;
+  left: 12%;
+  transform: rotate(0deg) scaleX(-1);
+  filter: blur(1px);
+  position: absolute;
+  z-index: 1;
+}
+.morango-3x1 {
+  width: 6%;
+  top: 235%;
+  left: 17%;
+  transform: rotate(0deg) scaleX(-1);
+  filter: blur(1px);
+  position: absolute;
+  z-index: -1;
+}
+.morango-3x2 {
+  width: 4.5%;
+  top: 230%;
+  right: 6%;
+  transform: rotate(0deg) scaleX(1);
+  filter: blur(0.5px);
+  position: absolute;
+  z-index: -1;
+}
+
+.morango-3x3 {
+  width: 6%;
+  top: 295%;
+  right: 40%;
+  transform: rotate(0deg) scaleX(1);
+  filter: blur(0.5px);
+  position: absolute;
+  z-index: -1;
+}
+.morango-4x1 {
+  width: 6%;
+  top: 355%;
+  right: -2%;
+  transform: rotate(0deg) scaleX(-1);
+  filter: blur(0.7px);
+  position: absolute;
+  z-index: -1;
+}
+
+.morango-4x2, .morango-4x3{
   display: none;
 }
 
